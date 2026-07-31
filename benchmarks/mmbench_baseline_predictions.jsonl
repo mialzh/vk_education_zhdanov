@@ -1,0 +1,300 @@
+{"index": 926, "question": "Какое из следующих утверждений соответствует картинке?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000979, "question": "Где это?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1982, "question": "В природе каковы отношения между этими двумя существами?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 3000941, "question": "Какова функция продемонстрированного объекта?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1505, "question": "Сколько видов фруктов изображено на картинке?", "gold": "C", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 2000793, "question": "Какое изображение показывает наибольший контраст?", "gold": "C", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 2001772, "question": "Какая формула дает такой же результат вычисления, как формула на рисунке?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001208, "question": "Что произойдет дальше?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3001053, "question": "Какая погода изображена на картинке?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1381, "question": "Какая профессия у людей слева?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3001031, "question": "Какая трансформация происходит на этом изображении?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 126, "question": "По изображению, какой элемент во внешности женщины больше всего создает впечатление игривости?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001965, "question": "Какова связь между этими двумя существами в природе?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 2001355, "question": "Какое настроение передает это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001377, "question": "Какая профессия у людей на этой фотографии?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1001232, "question": "Какое изображение более яркое?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000323, "question": "Что могут обменять Дженни и Оливия, чтобы обе получили то, что хотят?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3001500, "question": "Сколько бананов на изображении?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000126, "question": "Исходя из изображения, какой аспект внешнего вида женщины вносит наибольший вклад в впечатление игривости?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3001416, "question": "Какая профессия у людей справа?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000457, "question": "Какое из следующих утверждений описывает жизнь в независимом городе-государстве?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1000736, "question": "Кто изображен на этом снимке?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000963, "question": "Какова основная тема изображения?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 773, "question": "Какое изображение показывает наивысший контраст?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 2000838, "question": "Каковы природные взаимоотношения этих животных?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1001536, "question": "Объект, показанный на этом рисунке:", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 25, "question": "Какая подпись правильно описывает это изображение?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3000869, "question": "Каковы отношения между людьми на изображении?", "gold": "C", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 1000318, "question": "Какой раствор имеет более высокую концентрацию зеленых частиц?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 2001467, "question": "Что это за достопримечательность и где она находится?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000795, "question": "На каком изображении наибольшая резкость?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000997, "question": "Исходя из изображения, какова взаимосвязь между белой лошадью и черной лошадью?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 3000642, "question": "Где на картинке расположены две зебры?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2001117, "question": "На этом сравнительном рисунке верхний и нижний модули одного цвета?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1876, "question": "В каком направлении от Аргентины находится Чили?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3000804, "question": "Какое изображение является самым ярким?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 2000510, "question": "Какой текст может быть связан с этим изображением, опубликованным в Twitter?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2000695, "question": "Что изображено на этой картинке?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3001408, "question": "Какая профессия у людей на этом изображении?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000305, "question": "Какой раствор имеет более высокую концентрацию синих частиц?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 2000058, "question": "Какой из этих вариантов правильно описывает это изображение?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1000337, "question": "Что могут обменять Хлоя и Джастин, чтобы каждый получил то, что хочет?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 2001430, "question": "Кто это?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1199, "question": "Что произойдет дальше?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001244, "question": "Какая картинка более яркая?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2001717, "question": "Какова функция демонстрируемого объекта?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2000889, "question": "Какой вариант правильно описывает пространственное отношение объектов на изображении?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1001392, "question": "Какая профессия у людей на этой картинке?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000641, "question": "Примерно какую часть изображения занимает кот на картинке?", "gold": "B", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 1969, "question": "В природе, каковы взаимоотношения между этими двумя существами?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 494, "question": "Какой текст может быть связан с этим изображением, опубликованным в Twitter?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000205, "question": "Исходя из описания, как люди на изображении взаимодействуют с игрой?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001594, "question": "К какой категории относится это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001621, "question": "В каком стиле выполнена эта картина?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3001530, "question": "Где находится велосипед?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 67, "question": "Какой вариант является правильным описанием этого изображения?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3000231, "question": "Какой из этих штатов находится наиболее южно?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 2000345, "question": "Как называется показанная колония?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1000832, "question": "Каковы природные взаимоотношения этих животных?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1918, "question": "Какое человеческое поведение описывает эта картинка?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3001760, "question": "Площадь какой фигуры можно вычислить, используя формулу, показанную на этом изображении?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 2001015, "question": "Что верно?", "gold": "B", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 1588, "question": "К какой категории относится это изображение?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1001104, "question": "На картинке два физических макета, являются ли два квадратных слайдера одинакового размера?", "gold": "C", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 1000307, "question": "У какого раствора более высокая концентрация фиолетовых частиц?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 553, "question": "В каком стиле выполнено это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001076, "question": "На изображении показан горный ландшафт или прибрежный ландшафт?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001462, "question": "Какой это памятник и где он находится?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1000767, "question": "Кто изображен на этой фотографии?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 959, "question": "Какова основная тема изображения?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001234, "question": "Какое изображение более яркое?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1113, "question": "На этой сравнительной диаграмме, являются ли верхний и нижний модули одной и той же формы?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2001129, "question": "На этом изображении крылья бабочки одной формы?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 382, "question": "Основываясь на тексте, какое из следующих утверждений делает миграцию странствующего голубя особенным событием?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1001787, "question": "Какой из следующих подписей лучше всего описывает это изображение?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1963, "question": "В природе, какое отношение между этими двумя существами?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 2001539, "question": "Объект, показанный на этом рисунке:", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001047, "question": "Какой тип окружающей среды изображен на картинке?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1078, "question": "На изображении показан горный пейзаж или прибрежный пейзаж?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 856, "question": "Какую работу, скорее всего, выполняет человек на изображении?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3000070, "question": "Какая из этих подписей правильно описывает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3001385, "question": "Какая профессия у людей на этой фотографии?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3000216, "question": "Основываясь на изображении, что поведение собаки, прыгающей и играющей в фрисби, говорит о её самочувствии?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000198, "question": "Исходя из изображения, что говорит о взаимоотношениях мужчины и его маленькой черной собаки в шляпе?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 967, "question": "Где это находится?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000253, "question": "Какой из следующих параметров был зависимой переменной в этом эксперименте?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000067, "question": "Какая из этих подписей правильно описывает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 828, "question": "Каковы природные отношения между этими животными?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000200, "question": "Основываясь на изображении, какие преимущества для семьи в запуске воздушного змея в пасмурный день?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1000840, "question": "Каковы природные взаимоотношения этих животных?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 3000069, "question": "Какой из этих подписей правильно описывает изображение?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000576, "question": "Какое действие выполняется на этом изображении?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 2001532, "question": "В каком направлении смотрит человек?", "gold": "C", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3000138, "question": "Основываясь на изображении, что можно сказать о взаимоотношениях между людьми и слоном?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001424, "question": "Какая профессия у людей на этой фотографии?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 312, "question": "У какого раствора более высокая концентрация розовых частиц?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 199, "question": "Основываясь на изображении, какое преимущество имеет занятие скейтбордингом в помещении по сравнению с занятием скейтбордингом на улице?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000046, "question": "Какой из следующих вариантов является правильной подписью к этому изображению?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3001835, "question": "Какой из следующих подписей лучше всего описывает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1658, "question": "Какой код на Python может создать содержимое изображения?", "gold": "C", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3001425, "question": "Кто этот человек?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1176, "question": "Какое отношение могут иметь эти люди на этой картинке?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 2000586, "question": "Какое действие выполняется на этом изображении?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1938, "question": "Какое человеческое поведение описывает эта картинка?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001604, "question": "Какой стиль изображен на этой картине?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000534, "question": "Какая эмоция изображена на этой картинке?", "gold": "C", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 1001092, "question": "Два стула на картинке одного цвета?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001852, "question": "В каком направлении находится Румыния от Средиземного моря?", "gold": "D", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 941, "question": "Какова функция данного объекта?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1128, "question": "На этом изображении, два дельфина одинакового размера?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 1000615, "question": "Какое движение пытается передать это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1000089, "question": "Какой из вариантов является правильной подписью к этому изображению?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1000858, "question": "Два магнита расположены так, как показано на рисунке. Будут ли эти магниты притягиваться или отталкиваться?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 709, "question": "Извлечь текст из изображения", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 3000987, "question": "Как называется этот город?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 27, "question": "Какой из этих вариантов является правильной подписью к этому изображению?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 2001745, "question": "Что хочет выразить эта картинка?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1001947, "question": "Какими являются отношения между этими двумя существами в природе?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1000526, "question": "Определите эмоцию, выраженную на этом изображении.", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000865, "question": "Если жидкость на картинке содержит только один растворённый элемент, что, скорее всего, это за элемент?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3001876, "question": "В каком направлении находится Чили от Аргентины?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3001300, "question": "Какова форма этого объекта?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001898, "question": "Какое человеческое поведение описывает эта картинка?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 727, "question": "Кто изображен на этом фото?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000091, "question": "Какая подпись правильно описывает это изображение?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3001770, "question": "Какая формула имеет такой же результат вычислений, как формула на рисунке?", "gold": "D", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 47, "question": "Какой из этих вариантов является правильной подписью к этому изображению?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001860, "question": "В каком направлении находится Северная Корея от Южной Кореи?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1451, "question": "Кто этот человек?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3000239, "question": "Какой из этих штатов находится дальше всего на восток?", "gold": "D", "prediction_raw": "C", "prediction_choice": "C", "correct": false}
+{"index": 335, "question": "Что могут обменять Остин и Виктория, чтобы каждый из них получил то, что хочет?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3000602, "question": "Какого цвета матовый шар, который такой же величины, как серая металлическая вещь?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000503, "question": "Какой текст может быть связан с этим изображением, опубликованным в Twitter?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 1397, "question": "Какая профессия у людей на этом изображении?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3000803, "question": "Какое изображение показывает наибольшую резкость?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001116, "question": "В изображении-сравнении, одинаковой ли формы левые и правые модули?", "gold": "B", "prediction_raw": "C", "prediction_choice": "C", "correct": false}
+{"index": 863, "question": "Два магнита расположены так, как показано на рисунке. Подсказка: Магниты, которые притягиваются, стремятся друг к другу. Магниты, которые отталкиваются, раздвигаются. Будут ли эти магниты притягиваться или отталкиваться?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000054, "question": "Какой из этих вариантов является правильной подписью к этому изображению?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001243, "question": "Какое изображение более яркое?", "gold": "A", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 1422, "question": "Какая профессия у людей на этой картинке?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3001154, "question": "Какими могут быть отношения между двумя людьми на этом изображении?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001821, "question": "Какой из следующих подписей лучше всего описывает это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1000391, "question": "Что такое скаты?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2001425, "question": "Кто этот человек?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001642, "question": "какой код на Python сгенерирует результат, показанный на изображении?", "gold": "A", "prediction_raw": "C", "prediction_choice": "C", "correct": false}
+{"index": 2000869, "question": "Какое отношение между людьми на изображении?", "gold": "B", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 992, "question": "Где это находится?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2001050, "question": "Какой тип окружающей среды изображен на картинке?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 853, "question": "Какая работа наиболее вероятна для человека на изображении?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3000979, "question": "Где это?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2000902, "question": "Какой вариант правильно описывает взаимное расположение объектов на изображении?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 2001988, "question": "Какое отношение в природе между этими двумя существами?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001952, "question": "В природе, каковы взаимоотношения между этими двумя существами?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 2000491, "question": "Какая область на карте показывает Китай?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001060, "question": "Какой тип погоды изображен на картинке?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 507, "question": "Какой текст может быть ассоциирован с этим изображением, опубликованным в Twitter?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000788, "question": "Какое изображение является самым ярким?", "gold": "C", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 3000539, "question": "Какое чувство изображено на этой картинке?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3000992, "question": "Где это находится?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1852, "question": "В каком направлении от Средиземного моря находится Румыния?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2000768, "question": "Какое изображение самое яркое?", "gold": "A", "prediction_raw": "C", "prediction_choice": "C", "correct": false}
+{"index": 134, "question": "Основываясь на изображении, как забавные и увлекательные держатели для зубных щеток могут помочь детям развить лучшие привычки по уходу за зубами?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1680, "question": "Какой код на Python может генерировать содержимое изображения?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 3001006, "question": "Где женщина?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 595, "question": "Какое действие выполняется на этом изображении?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 1711, "question": "Какова функция продемонстрированного объекта?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1000290, "question": "Подумайте о магнитной силе между магнитами в каждой паре. Какое из следующих утверждений верно?", "gold": "A", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 1000648, "question": "В какую сторону смотрит этот человек на фотографии?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1753, "question": "Какой особый день связан с этим постером?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001388, "question": "Какая профессия у людей на этом изображении?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1438, "question": "Кто этот человек?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001428, "question": "Кто этот человек?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000506, "question": "Какой текст может быть связан с этим изображением, опубликованным в Twitter?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000595, "question": "Какое действие выполнено на этом изображении?", "gold": "A", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 3001773, "question": "На этом рисунке показано домашнее задание Анны на каждый будний день. Можете сказать, что Анна должна делать во вторник?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3001831, "question": "Какой из следующих подписей лучше всего описывает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000196, "question": "Основываясь на изображении, в каких активностях недавно могла участвовать пара?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1489, "question": "В каком углу находятся красные бананы?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000425, "question": "Соединенные Штаты имеют федеральную систему. Основываясь на этих определениях, какое из этих утверждений, скорее всего, сделает человек, живущий в федеральной системе?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 2001913, "question": "Какое человеческое поведение описывает эта картина?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3000764, "question": "Кто изображен на этом изображении?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3000133, "question": "Исходя из изображения, какое занятие, вероятно, выполняется на основе предметов на столе?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 1000431, "question": "Дополните предложение.\nИндийская летучая лисица это ().", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001945, "question": "Какое взаимоотношение в природе между этими двумя существами?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3000998, "question": "Исходя из изображения, каково отношение между цветами и вазой?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1287, "question": "Какой формы этот объект?", "gold": "C", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 3001328, "question": "Какое настроение передает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001950, "question": "В природе, какова взаимосвязь между этими двумя существами?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 2000226, "question": "Что является столицей Аляски?", "gold": "B", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 305, "question": "Какой раствор имеет более высокую концентрацию синих частиц?", "gold": "A", "prediction_raw": "C", "prediction_choice": "C", "correct": false}
+{"index": 1000673, "question": "Сколько коров на этой картинке?", "gold": "B", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 2000205, "question": "Основываясь на описании, как люди на изображении взаимодействуют с игрой?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001279, "question": "Какое изображение более красочное?", "gold": "B", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 261, "question": "Какое утверждение описывает экосистему Большой пустыни Виктория?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1328, "question": "Какое настроение передает это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001067, "question": "Можете определить, в какое время года была сделана фотография?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001311, "question": "Какого цвета этот объект?", "gold": "A", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 1001354, "question": "Какое настроение передает это изображение?", "gold": "C", "prediction_raw": "D", "prediction_choice": "D", "correct": false}
+{"index": 1693, "question": "Какова функция продемонстрированного объекта?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000461, "question": "После окончания Аккадской империи многие города и империи пытались контролировать Месопотамию. Вокруг 1790-х годов до н. э., какая империя начала контролировать Месопотамию?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1001323, "question": "Какую эмоцию выражает этот эмодзи?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 801, "question": "Какое изображение показывает самый высокий контраст?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1144, "question": "Каковы могут быть отношения между двумя людьми на этом изображении?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1370, "question": "Какое настроение передает это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001771, "question": "Для чего может использоваться формула на этом изображении?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 825, "question": "Какая категория сцены лучше всего соответствует этому изображению?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1927, "question": "Какой вид человеческого поведения описывается на этой картинке?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001382, "question": "Какая профессия у людей на этой картинке?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001175, "question": "Каковы могут быть отношения этих людей на изображении?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1759, "question": "Площадь какой фигуры можно рассчитать по формуле на этой картинке?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3001172, "question": "Каковы могут быть отношения между двумя главными персонажами на этом изображении?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3001901, "question": "Какой вид человеческого поведения описывает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001506, "question": "Сколько пончиков на изображении?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3000622, "question": "Какое движение хочет передать это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1568, "question": "Объект, показанный на этом рисунке:", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3001339, "question": "Какое настроение передает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3000965, "question": "Какова главная тема изображения?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1001287, "question": "Какова форма этого объекта?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 3000918, "question": "Какое из следующих утверждений соответствует изображению?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000308, "question": "Дополните текст, чтобы описать диаграмму.\nЧастицы растворенного вещества двигались в обоих направлениях через проницаемую мембрану. Но больше частиц растворенного вещества перемещалось через мембрану (). Когда концентрация на обеих сторонах стала равной, частицы достигли равновесия.", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1000155, "question": "Основываясь на изображении, какие меры следует принять для благополучия лошади на поле?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1034, "question": "Какое главное событие изображено на этом изображении?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2000312, "question": "Какая раствор имеет более высокую концентрацию розовых частиц?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3001428, "question": "Кто этот человек?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001382, "question": "Какая профессия у людей на этой картинке?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1001825, "question": "Какой из следующих подписей лучше всего описывает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001740, "question": "Какая операция с дробями представлена этой формулой?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1000632, "question": "Где расположен медведь на картинке?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 407, "question": "Согласно временной шкале, когда люди начали играть в поло?", "gold": "B", "prediction_raw": "C", "prediction_choice": "C", "correct": false}
+{"index": 1374, "question": "Какое настроение передаёт это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3000687, "question": "Что за объект изображен на этой картинке?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 909, "question": "Какое из следующих утверждений соответствует изображению?", "gold": "A", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 1000695, "question": "Что за объект на этой картинке?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 3001447, "question": "Кто этот человек?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3001987, "question": "Каковы взаимоотношения между этими двумя существами в природе?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 1001030, "question": "Каков неудачный исход на этом изображении?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 210, "question": "Основываясь на изображении, что символизирует контраст между традиционной одеждой монаха и использованием мобильного телефона?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000155, "question": "На основании изображения, какие меры необходимо принять для благополучия лошади на поле?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 78, "question": "Какой из этих подписей правильно описывает данное изображение?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1001901, "question": "Какое человеческое поведение описывает эта картинка?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1001918, "question": "Какое человеческое поведение описывает эта картинка?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3001049, "question": "Какой тип окружения изображен на картинке?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1000399, "question": "Что такое пальцы бананового растения?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1001969, "question": "В природе, какова взаимосвязь между этими двумя существами?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 3001424, "question": "Какая профессия у людей на этой картинке?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1727, "question": "Какова функция демонстрируемого объекта?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000792, "question": "Какое изображение самое яркое?", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 1363, "question": "Какое настроение передает это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 55, "question": "Какой из вариантов правильное описание этого изображения?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 2000289, "question": "Какое свойство объединяет эти три объекта?", "gold": "A", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 3000936, "question": "Какова функция демонстрируемого объекта?", "gold": "D", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 827, "question": "Какая категория сцены лучше всего соответствует этому изображению?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1000134, "question": "Как, согласно изображению, забавные и увлекательные держатели для зубных щеток могут помочь детям развить лучшие привычки гигиены зубов?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 818, "question": "Какой категории сцены лучше всего соответствует это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2000761, "question": "Кто изображен на этой фотографии?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3000584, "question": "Какое действие выполняется на этом изображении?", "gold": "A", "prediction_raw": "C", "prediction_choice": "C", "correct": false}
+{"index": 3001900, "question": "Какое человеческое поведение описано на этой картинке?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3000715, "question": "Извлеките текст с изображения", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 3001904, "question": "Какое человеческое поведение описывает эта картинка?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2001825, "question": "Какая из следующих подписей лучше всего описывает это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1413, "question": "Какая профессия у людей на этой картине?", "gold": "B", "prediction_raw": "C", "prediction_choice": "C", "correct": false}
+{"index": 1001159, "question": "Каковы возможные отношения между двумя людьми на этом изображении?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001459, "question": "Что это за достопримечательность? И где она находится?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 2001001, "question": "Судя по изображению, какова взаимосвязь между белым мальчиком и желтым мальчиком?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001169, "question": "Каковы могут быть отношения между двумя людьми на этом изображении?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1106, "question": "Лошади на картинке одного размера?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1000462, "question": "Какой обозначение показывает территорию Македонии?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1001066, "question": "Можете определить, в какое время года была сделана эта фотография?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3001067, "question": "Можете ли вы определить сезон, в который сделана фотография?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 3001808, "question": "Какая из следующих подписей лучше всего описывает это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001179, "question": "Какова может быть связь между этими людьми на этом изображении?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1258, "question": "Какая картина более яркая?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000471, "question": "Исходя из временной шкалы, какое из следующих утверждений является верным?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2000984, "question": "Как называется этот университет?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001351, "question": "Какое настроение передает это изображение?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 2001469, "question": "Что это за достопримечательность и где она находится?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1001195, "question": "Что произойдет дальше?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 144, "question": "Исходя из изображения, какой вид деятельности можно предположить, что мужчина занимается?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1001549, "question": "Объект, показанный на этом рисунке:", "gold": "C", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 1001479, "question": "Что это?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3000968, "question": "Где это находится?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 448, "question": "Какой термин соответствует изображению?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 477, "question": "Какой термин соответствует картинке?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 946, "question": "Какова функция продемонстрированного объекта?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2000183, "question": "На основании изображения, какова цель использования зонта человеком, идущим под дождем?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 3000818, "question": "Какая категория сцены лучше всего соответствует этому изображению?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 1243, "question": "Какое изображение более яркое?", "gold": "B", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 1000193, "question": "Судя по изображению, какова одна из потенциальных целей этого места?", "gold": "B", "prediction_raw": "B", "prediction_choice": "B", "correct": true}
+{"index": 3000856, "question": "Какая работа, скорее всего, у человека на изображении?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 2001770, "question": "Какая формула даст тот же результат, что и формула на рисунке?", "gold": "C", "prediction_raw": "A", "prediction_choice": "A", "correct": false}
+{"index": 1597, "question": "какой стиль изображен на этой картине?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1000889, "question": "Какой вариант правильно описывает взаимосвязь объектов на изображении?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 1001026, "question": "Каков предполагаемый результат на этом изображении?", "gold": "D", "prediction_raw": "B", "prediction_choice": "B", "correct": false}
+{"index": 2001805, "question": "Какой из следующих подписей лучше всего описывает это изображение?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1000853, "question": "Какую работу, скорее всего, выполняет человек на изображении?", "gold": "D", "prediction_raw": "D", "prediction_choice": "D", "correct": true}
+{"index": 3001458, "question": "Что это за достопримечательность и где она находится?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 2000210, "question": "Основываясь на изображении, что символизирует контраст между традиционным облачением монаха и использованием мобильного телефона?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 3001464, "question": "Что это за достопримечательность? И где она находится?", "gold": "C", "prediction_raw": "C", "prediction_choice": "C", "correct": true}
+{"index": 1000364, "question": "Пластик это минерал?", "gold": "A", "prediction_raw": "A", "prediction_choice": "A", "correct": true}
+{"index": 1001867, "question": "В каком направлении находится Туркменистан от Ирана?", "gold": "A", "prediction_raw": "B", "prediction_choice": "B", "correct": false}

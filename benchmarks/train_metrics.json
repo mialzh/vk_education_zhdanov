@@ -1,0 +1,12 @@
+{
+  "train_runtime": 5586.3066,
+  "train_samples_per_second": 0.537,
+  "train_steps_per_second": 0.067,
+  "total_flos": 2.261849227095245e+16,
+  "train_loss": 0.6225505911509196,
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "dataset_id": "deepvk/GQA-ru",
+  "train_samples": 3000,
+  "validation_samples": 256,
+  "fast_run": false
+}

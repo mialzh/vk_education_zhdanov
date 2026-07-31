@@ -1,0 +1,300 @@
+{"id": "202060197", "imageId": "n14087", "question": "За каким предметом мебели находятся шторы?", "gold": "диван", "prediction": "на стене", "exact": false, "first_word_match": false}
+{"id": "201430790", "imageId": "n206785", "question": "За что держится человек?", "gold": "за очки", "prediction": "галстук", "exact": false, "first_word_match": false}
+{"id": "20482152", "imageId": "n195249", "question": "Ожерелье выглядит толстым?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "201887079", "imageId": "n429961", "question": "Какого цвета капуста рядом с цветной капустой?", "gold": "фиолетовый", "prediction": "фиолетовая", "exact": false, "first_word_match": false}
+{"id": "201307404", "imageId": "n161313", "question": "Вы видите и шлемы, и лыжи?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20652814", "imageId": "n400036", "question": "Какого цвета деревья рядом с машинами?", "gold": "зелёные", "prediction": "зелёного", "exact": false, "first_word_match": false}
+{"id": "201175443", "imageId": "n357784", "question": "Эта женщина блондинка?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "2044572", "imageId": "n184551", "question": "Чем прикрыт мужчина?", "gold": "зонтом", "prediction": "утюгом", "exact": false, "first_word_match": false}
+{"id": "201068382", "imageId": "n159802", "question": "Эта девушка европеоидной или азиатской расы?", "gold": "азиатской", "prediction": "азиатская", "exact": false, "first_word_match": false}
+{"id": "2066119", "imageId": "n356822", "question": "Рядом с кем сидит пожилой человек?", "gold": "девочка", "prediction": "дети", "exact": false, "first_word_match": false}
+{"id": "202179291", "imageId": "n523165", "question": "Отличается ли верёвка по цвету от велосипеда?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201935943", "imageId": "n500209", "question": "Это коричневая полка?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202179497", "imageId": "n523165", "question": "Высокие здания низкие или высокие?", "gold": "высокие", "prediction": "низкие", "exact": false, "first_word_match": false}
+{"id": "2098040", "imageId": "n513429", "question": "Какое устройство находится справа от миски?", "gold": "клавиатура", "prediction": "ноутбук", "exact": false, "first_word_match": false}
+{"id": "20177475", "imageId": "n55058", "question": "Разделочная доска сделана из того же материала, что и стол?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20441893", "imageId": "n207708", "question": "Есть ли здесь стол или тарелка прямоугольной формы?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "2076709", "imageId": "n214497", "question": "То окно, которое не узкое, серое?", "gold": "нет", "prediction": "вверх", "exact": false, "first_word_match": false}
+{"id": "20306501", "imageId": "n554880", "question": "Кто сидит рядом с женщиной?", "gold": "мужчина", "prediction": "человек", "exact": false, "first_word_match": false}
+{"id": "201640171", "imageId": "n235859", "question": "С какой стороны картины находится лампочка?", "gold": "справа", "prediction": "справа", "exact": true, "first_word_match": true}
+{"id": "20341195", "imageId": "n346247", "question": "Что находится перед лестницей?", "gold": "двери", "prediction": "пикап", "exact": false, "first_word_match": false}
+{"id": "202180317", "imageId": "n380113", "question": "Кто наклоняется?", "gold": "футболист", "prediction": "женщина", "exact": false, "first_word_match": false}
+{"id": "201061171", "imageId": "n25275", "question": "Кто пинает футбольный мяч?", "gold": "мальчик", "prediction": "мальчик", "exact": true, "first_word_match": true}
+{"id": "201997727", "imageId": "n319845", "question": "Деревья и лиственные, и яркие?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202285527", "imageId": "n100991", "question": "Видишь ли ты вафли слева от вилки?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20645843", "imageId": "n98544", "question": "Большая ли ванная комната?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201889392", "imageId": "n88366", "question": "Чем покрыта белая сторона горы?", "gold": "небом", "prediction": "снегом", "exact": false, "first_word_match": false}
+{"id": "201687367", "imageId": "n228268", "question": "Весло синее?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201956911", "imageId": "n536256", "question": "Телевизор выключен?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "201206842", "imageId": "n222915", "question": "Отличается ли форма тарелки от формы миски?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201976752", "imageId": "n279173", "question": "У этого рюкзака есть синий цвет?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201434110", "imageId": "n545516", "question": "Что держит мужчина, который выглядит тяжёлым?", "gold": "телефон", "prediction": "смартфон", "exact": false, "first_word_match": false}
+{"id": "20818790", "imageId": "n279581", "question": "Есть ли на картинке мячи или скворечники?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201759373", "imageId": "n150962", "question": "На изображении есть и окна, и двери?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20935904", "imageId": "n44249", "question": "Штаны мягкие и фиолетовые?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201462581", "imageId": "n508641", "question": "Какого цвета перчатка?", "gold": "черный", "prediction": "черная", "exact": false, "first_word_match": false}
+{"id": "201997004", "imageId": "n250715", "question": "В чем сидит пилот?", "gold": "в кресле", "prediction": "в кабине", "exact": false, "first_word_match": false}
+{"id": "201639012", "imageId": "n271392", "question": "Какой высоты телефоны?", "gold": "высокие", "prediction": "высокие", "exact": true, "first_word_match": true}
+{"id": "202023284", "imageId": "n95313", "question": "Шкаф и книжная полка за кроватью заполнены?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20899909", "imageId": "n186491", "question": "Это круглый стол?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "2053598", "imageId": "n146555", "question": "Насколько чистая улица?", "gold": "грязная", "prediction": "очень грязная", "exact": false, "first_word_match": false}
+{"id": "20600202", "imageId": "n196058", "question": "Какое животное смотрит на маленькую ветку дерева?", "gold": "зебры", "prediction": "зебра", "exact": false, "first_word_match": false}
+{"id": "20794305", "imageId": "n278453", "question": "Человек носит очки?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "202228722", "imageId": "n77818", "question": "Какая форма у книги?", "gold": "прямоугольная", "prediction": "квадратная", "exact": false, "first_word_match": false}
+{"id": "20381508", "imageId": "n398257", "question": "Что находится на деревянной полке?", "gold": "книга", "prediction": "книги", "exact": false, "first_word_match": false}
+{"id": "20149742", "imageId": "n65866", "question": "Из чего сделана ванна?", "gold": "фарфор", "prediction": "керамическая плитка", "exact": false, "first_word_match": false}
+{"id": "201671758", "imageId": "n410289", "question": "Потолок находится над ванной?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202227938", "imageId": "n77818", "question": "Этот развлекательный центр полный и деревянный?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201407060", "imageId": "n282607", "question": "Ракетка имеет другой цвет, чем пол?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "2097650", "imageId": "n513429", "question": "С какой стороны монитор?", "gold": "справа", "prediction": "справа", "exact": true, "first_word_match": true}
+{"id": "201068393", "imageId": "n159802", "question": "Кто указывает на розовую вещь слева от бутылки с водой?", "gold": "девочка", "prediction": "девочка", "exact": true, "first_word_match": true}
+{"id": "201492231", "imageId": "n9856", "question": "Какая одежда не мятая?", "gold": "шляпа", "prediction": "куртка", "exact": false, "first_word_match": false}
+{"id": "20395003", "imageId": "n369313", "question": "Торт находится слева или справа от ножа, который выглядит синим?", "gold": "слева", "prediction": "слева", "exact": true, "first_word_match": true}
+{"id": "20923257", "imageId": "n480253", "question": "Скорая помощь, которая находится слева от рабочих, припаркована рядом с амбаром?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202080923", "imageId": "n314630", "question": "Выполнены ли переключатель и дом из одного и того же материала?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201511034", "imageId": "n575770", "question": "Носки выглядят жёлтыми?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "201319550", "imageId": "n508733", "question": "Что перед женщинами?", "gold": "рама окна", "prediction": "пицца", "exact": false, "first_word_match": false}
+{"id": "201393533", "imageId": "n305495", "question": "Он высокий и старый?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201360896", "imageId": "n541688", "question": "Кто носит куртку?", "gold": "девочка", "prediction": "девочка", "exact": true, "first_word_match": true}
+{"id": "201739331", "imageId": "n485969", "question": "За чем стоит игрок?", "gold": "за питчером", "prediction": "играть", "exact": false, "first_word_match": false}
+{"id": "20883215", "imageId": "n159284", "question": "Кто носит кепку?", "gold": "мальчик", "prediction": "мужчина", "exact": false, "first_word_match": false}
+{"id": "20157219", "imageId": "n170941", "question": "Есть ли картофель на этой фотографии?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201974551", "imageId": "n274905", "question": "Штаны коричневые?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201880341", "imageId": "n95369", "question": "Какого размера ванна?", "gold": "маленькая", "prediction": "маленькая", "exact": true, "first_word_match": true}
+{"id": "201556973", "imageId": "n525901", "question": "Какого размера открытая книга?", "gold": "большая", "prediction": "маленькая", "exact": false, "first_word_match": false}
+{"id": "20644777", "imageId": "n250821", "question": "Кто смотрит за кошкой?", "gold": "мужчина", "prediction": "человек", "exact": false, "first_word_match": false}
+{"id": "20381361", "imageId": "n398257", "question": "На каком предмете мебели висит толстовка?", "gold": "стул", "prediction": "стул", "exact": true, "first_word_match": true}
+{"id": "2097749", "imageId": "n513429", "question": "Какое устройство закрыто, монитор или ноутбук?", "gold": "монитор", "prediction": "ноутбук", "exact": false, "first_word_match": false}
+{"id": "201319528", "imageId": "n508733", "question": "Кажется ли, что пожилые женщины идут пешком?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20654958", "imageId": "n199097", "question": "Цвет дорожного знака совпадает с цветом транспортного средства?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20573724", "imageId": "n162108", "question": "С какой стороны туалетная бумага?", "gold": "слева", "prediction": "слева", "exact": true, "first_word_match": true}
+{"id": "202243514", "imageId": "n557666", "question": "Какой транспорт находится слева от женщины?", "gold": "грузовик", "prediction": "автомобиль", "exact": false, "first_word_match": false}
+{"id": "20316971", "imageId": "n350766", "question": "У сушилки для посуды и микроволновки одинаковый цвет?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "20856795", "imageId": "n293477", "question": "Из какого материала сделана белая кровать, ткани или кожи?", "gold": "ткани", "prediction": "ткани", "exact": true, "first_word_match": true}
+{"id": "20657188", "imageId": "n486200", "question": "Где находится дорожный знак?", "gold": "на улице", "prediction": "на столбе", "exact": false, "first_word_match": false}
+{"id": "201227982", "imageId": "n154856", "question": "Какой транспорт находится позади вэна?", "gold": "автомобиль", "prediction": "автомобиль", "exact": true, "first_word_match": true}
+{"id": "201047489", "imageId": "n234683", "question": "Какая одежда не черная?", "gold": "рубашка", "prediction": "рубашка", "exact": true, "first_word_match": true}
+{"id": "20468802", "imageId": "n171169", "question": "Что накрыто мужчиной?", "gold": "шлем", "prediction": "лошадь", "exact": false, "first_word_match": false}
+{"id": "20600070", "imageId": "n196058", "question": "Что находится перед деревом?", "gold": "кустарник", "prediction": "зебры", "exact": false, "first_word_match": false}
+{"id": "202037014", "imageId": "n200225", "question": "Какая еда не жёлтая, сыр или пепперони?", "gold": "пепперони", "prediction": "сыр", "exact": false, "first_word_match": false}
+{"id": "201347387", "imageId": "n65202", "question": "Кто носит кепку?", "gold": "скейтбордист", "prediction": "мужчина", "exact": false, "first_word_match": false}
+{"id": "2056050", "imageId": "n263180", "question": "Что перед машиной?", "gold": "жилой дом", "prediction": "автобус", "exact": false, "first_word_match": false}
+{"id": "201676077", "imageId": "n233607", "question": "Что стоит на металлической полке?", "gold": "лампа", "prediction": "ноутбук", "exact": false, "first_word_match": false}
+{"id": "20863646", "imageId": "n14", "question": "С какой стороны изображения находится шлем?", "gold": "справа", "prediction": "справа", "exact": true, "first_word_match": true}
+{"id": "20162311", "imageId": "n202379", "question": "Кто стоит?", "gold": "мальчик", "prediction": "ребенок", "exact": false, "first_word_match": false}
+{"id": "202266070", "imageId": "n534106", "question": "Что находится на полу?", "gold": "диван", "prediction": "полотенце", "exact": false, "first_word_match": false}
+{"id": "201392027", "imageId": "n477702", "question": "Шорты выглядят черными?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20857193", "imageId": "n293477", "question": "Что лежит рядом с мобильным телефоном?", "gold": "пудра", "prediction": "бальзам", "exact": false, "first_word_match": false}
+{"id": "201638899", "imageId": "n271392", "question": "В какой части фотографии находятся пожилые мужчины, вверху или внизу?", "gold": "внизу", "prediction": "внизу", "exact": true, "first_word_match": true}
+{"id": "201935444", "imageId": "n556604", "question": "Скейтпарк выглядит твердым и гладким?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201228089", "imageId": "n154856", "question": "Какой транспорт находится перед входом?", "gold": "фургон", "prediction": "автомобили", "exact": false, "first_word_match": false}
+{"id": "201879053", "imageId": "n496803", "question": "Юбка короткая и зелёная?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201109396", "imageId": "n167164", "question": "На какой стороне изображения находится дом?", "gold": "справа", "prediction": "справа", "exact": true, "first_word_match": true}
+{"id": "201576805", "imageId": "n187961", "question": "Какое животное ведет человек, идущий впереди?", "gold": "коза", "prediction": "собака", "exact": false, "first_word_match": false}
+{"id": "202257932", "imageId": "n216553", "question": "Какого цвета, по-вашему, брюки?", "gold": "светло-синий", "prediction": "синие", "exact": false, "first_word_match": false}
+{"id": "202156791", "imageId": "n543966", "question": "Трава перед чем?", "gold": "скалами", "prediction": "камень", "exact": false, "first_word_match": false}
+{"id": "202133684", "imageId": "n412144", "question": "Кто смотрит вверх?", "gold": "скейтбордист", "prediction": "кто-то", "exact": false, "first_word_match": false}
+{"id": "201393599", "imageId": "n305495", "question": "Какая одежда тёмная?", "gold": "рубашка", "prediction": "футболка", "exact": false, "first_word_match": false}
+{"id": "20503773", "imageId": "n324644", "question": "На чём висят светофоры?", "gold": "на кабелях", "prediction": "на проводах", "exact": false, "first_word_match": false}
+{"id": "20344936", "imageId": "n560243", "question": "Что находится перед растениями?", "gold": "лужайка", "prediction": "цветы", "exact": false, "first_word_match": false}
+{"id": "20706336", "imageId": "n264887", "question": "У колонки белый цвет?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "201400167", "imageId": "n344136", "question": "Книжный шкаф справа?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201590227", "imageId": "n260762", "question": "Что это за транспортное средство, грузовик или автобус?", "gold": "грузовик", "prediction": "грузовик", "exact": true, "first_word_match": true}
+{"id": "201156248", "imageId": "n146522", "question": "Кто носит спортивную обувь?", "gold": "мальчик", "prediction": "ребенок", "exact": false, "first_word_match": false}
+{"id": "202121345", "imageId": "n140421", "question": "Отличается ли цвет столешницы от цвета бутылки с мылом?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201704515", "imageId": "n164272", "question": "Корова над цветами черно-белая или разноцветная?", "gold": "черно-белая", "prediction": "черно-белая", "exact": true, "first_word_match": true}
+{"id": "201920420", "imageId": "n187544", "question": "Шорты такого же цвета, как и обувь?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201455937", "imageId": "n413761", "question": "Что перед машиной?", "gold": "холм", "prediction": "дерево", "exact": false, "first_word_match": false}
+{"id": "20508279", "imageId": "n511913", "question": "Какой предмет мебели находится слева от книг справа?", "gold": "стул", "prediction": "стул", "exact": true, "first_word_match": true}
+{"id": "201935131", "imageId": "n556604", "question": "Есть ли за зеленым деревом слоны?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201480314", "imageId": "n39114", "question": "Кто на этом изображении стоит?", "gold": "мальчик", "prediction": "мальчик", "exact": true, "first_word_match": true}
+{"id": "201480374", "imageId": "n39114", "question": "На чем стоит мальчик?", "gold": "на насыпи", "prediction": "на скейтборде", "exact": false, "first_word_match": false}
+{"id": "201055838", "imageId": "n259002", "question": "Какого размера, по-вашему, мяч?", "gold": "маленький", "prediction": "среднего", "exact": false, "first_word_match": false}
+{"id": "20836894", "imageId": "n507959", "question": "Тротуар красный и широкий?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "201795611", "imageId": "n119944", "question": "Какой длины шорты из джинсовой ткани?", "gold": "короткие", "prediction": "короткие", "exact": true, "first_word_match": true}
+{"id": "201795022", "imageId": "n119944", "question": "Большой ли слон и темно-коричневого цвета?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20940134", "imageId": "n240666", "question": "Раковина под зеркалом большая и белая?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "201752849", "imageId": "n262929", "question": "Рубашка обычная и длинная?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201885238", "imageId": "n222297", "question": "Внутри чего находится фрисби?", "gold": "забор", "prediction": "бассейна", "exact": false, "first_word_match": false}
+{"id": "201347392", "imageId": "n65202", "question": "Кто носит кроссовки?", "gold": "скейтбордист", "prediction": "мужчина", "exact": false, "first_word_match": false}
+{"id": "20709931", "imageId": "n24526", "question": "Есть ли мотоцикл перед автомобилем на дороге?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "2059441", "imageId": "n130638", "question": "Это в помещении?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201235530", "imageId": "n527589", "question": "Какой длины полки?", "gold": "длинные", "prediction": "длинные", "exact": true, "first_word_match": true}
+{"id": "20898561", "imageId": "n243701", "question": "Что общего у сигнального света и дороги?", "gold": "цвет", "prediction": "улица", "exact": false, "first_word_match": false}
+{"id": "20136582", "imageId": "n446242", "question": "Где женщина?", "gold": "на унитазе", "prediction": "на унитазе", "exact": true, "first_word_match": false}
+{"id": "201207348", "imageId": "n222915", "question": "В какой части изображения находится металлический столовый прибор, внизу или вверху?", "gold": "вверху", "prediction": "внизу", "exact": false, "first_word_match": false}
+{"id": "201624317", "imageId": "n59676", "question": "На картинке есть нож или торт?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "201056240", "imageId": "n259002", "question": "Оба ли, зритель слева от машины и футболист справа от мяча, мужчины?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20536265", "imageId": "n410476", "question": "За каким животным находится бизон?", "gold": "жираф", "prediction": "за жирафом", "exact": false, "first_word_match": false}
+{"id": "20511445", "imageId": "n229548", "question": "Какое водное транспортное средство переносит большой вертолёт над океаном?", "gold": "корабль", "prediction": "катер", "exact": false, "first_word_match": false}
+{"id": "201885301", "imageId": "n222297", "question": "Из какого материала сделан этот забор?", "gold": "металл", "prediction": "железо", "exact": false, "first_word_match": false}
+{"id": "20716779", "imageId": "n67005", "question": "Отличается ли шнур по цвету от кровати?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20645616", "imageId": "n98544", "question": "Что опирается на стену и при этом не грязное?", "gold": "унитаз", "prediction": "ванна", "exact": false, "first_word_match": false}
+{"id": "201030589", "imageId": "n54424", "question": "Мальчик слева или справа от подушки, которая выглядит квадратной?", "gold": "слева", "prediction": "справа", "exact": false, "first_word_match": false}
+{"id": "201739118", "imageId": "n485969", "question": "Кожаный ремень выглядит тонким и красным?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201822331", "imageId": "n417401", "question": "Что находится перед туалетом?", "gold": "раковина", "prediction": "туалетная бумага", "exact": false, "first_word_match": false}
+{"id": "20511574", "imageId": "n229548", "question": "Что перед горами?", "gold": "океан", "prediction": "воздушный судно", "exact": false, "first_word_match": false}
+{"id": "201682273", "imageId": "n51658", "question": "Кто играет?", "gold": "мужчина", "prediction": "теннисист", "exact": false, "first_word_match": false}
+{"id": "201979208", "imageId": "n329514", "question": "Кто спускается по ступенькам?", "gold": "скейтбордист", "prediction": "человек", "exact": false, "first_word_match": false}
+{"id": "202169091", "imageId": "n451187", "question": "Как называются транспортные средства, припаркованные на улице, сделанной из бетона?", "gold": "автомобили", "prediction": "автомобили", "exact": true, "first_word_match": true}
+{"id": "201438346", "imageId": "n66756", "question": "С какой стороны изображения находится арбитр?", "gold": "слева", "prediction": "слева", "exact": true, "first_word_match": true}
+{"id": "202021409", "imageId": "n255161", "question": "Какой знак изображён на этой картинке?", "gold": "знак остановки", "prediction": "стоп", "exact": false, "first_word_match": false}
+{"id": "20452185", "imageId": "n6908", "question": "Цветы находятся в чём?", "gold": "стекле", "prediction": "вазе", "exact": false, "first_word_match": false}
+{"id": "20647309", "imageId": "n98540", "question": "Какой высоты носки?", "gold": "высокие", "prediction": "высокие", "exact": true, "first_word_match": true}
+{"id": "20752493", "imageId": "n209843", "question": "Туалет белого цвета находится слева или справа от деревянного шкафа?", "gold": "слева", "prediction": "слева", "exact": true, "first_word_match": true}
+{"id": "20894130", "imageId": "n272313", "question": "На этом изображении есть и шлем, и мотоцикл?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20896577", "imageId": "n548534", "question": "Какой прибор находится над столешницей?", "gold": "микроволновка", "prediction": "кухонный комбайн", "exact": false, "first_word_match": false}
+{"id": "20287967", "imageId": "n317260", "question": "Сидят ли зрители слева от бейсболиста и зрители справа от бейсболиста?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "20543083", "imageId": "n100552", "question": "Что перед забором?", "gold": "куст", "prediction": "слон", "exact": false, "first_word_match": false}
+{"id": "201412266", "imageId": "n143672", "question": "Что использует лыжник, который не является женщиной?", "gold": "лыжи", "prediction": "штаны", "exact": false, "first_word_match": false}
+{"id": "201951727", "imageId": "n256120", "question": "Какой транспорт металлический?", "gold": "фургон", "prediction": "вагон", "exact": false, "first_word_match": false}
+{"id": "201976963", "imageId": "n279173", "question": "Он за флагами?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201669557", "imageId": "n238266", "question": "На каком предмете мебели лежат печенья?", "gold": "стол", "prediction": "радиатор", "exact": false, "first_word_match": false}
+{"id": "20247595", "imageId": "n49310", "question": "Какое место изображено?", "gold": "лужайка", "prediction": "сад", "exact": false, "first_word_match": false}
+{"id": "20361323", "imageId": "n352479", "question": "Носит ли сноубордист защитные очки?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20818712", "imageId": "n279581", "question": "Кто носит шлем?", "gold": "бейсболист", "prediction": "бейсболист", "exact": true, "first_word_match": true}
+{"id": "20667753", "imageId": "n181355", "question": "Кажется ли молодая женщина взрослой и блондинкой?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202021477", "imageId": "n255161", "question": "Что находится на столбе указателя?", "gold": "произведение искусства", "prediction": "знак", "exact": false, "first_word_match": false}
+{"id": "20489694", "imageId": "n145498", "question": "На какой стороне изображения находится синяя подушка?", "gold": "слева", "prediction": "слева", "exact": true, "first_word_match": true}
+{"id": "20177765", "imageId": "n55058", "question": "Из чего сделано мясо, лежащее на кухонной утвари из дерева?", "gold": "бургер", "prediction": "говядина", "exact": false, "first_word_match": false}
+{"id": "201264276", "imageId": "n357126", "question": "Какой транспортный средство припарковано возле здания из кирпича?", "gold": "автобус", "prediction": "автобус", "exact": true, "first_word_match": true}
+{"id": "20435019", "imageId": "n431447", "question": "Что наполнено пиццей?", "gold": "коробка для пиццы", "prediction": "коробка", "exact": false, "first_word_match": false}
+{"id": "20794354", "imageId": "n278453", "question": "Кольцо выглядит чёрным и круглым?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "20226398", "imageId": "n68769", "question": "Отличается ли цвет потолка от цвета тарелки?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201504883", "imageId": "n298104", "question": "Выглядит ли высокий человек счастливым и стройным?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20818708", "imageId": "n279581", "question": "Где находится бьющий?", "gold": "на домашней плите", "prediction": "на поле", "exact": false, "first_word_match": false}
+{"id": "20412405", "imageId": "n445353", "question": "Какая мебель находится слева от коробок?", "gold": "стул", "prediction": "диван", "exact": false, "first_word_match": false}
+{"id": "201482397", "imageId": "n470920", "question": "Полосатые брюки кажутся черно-белыми?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20963662", "imageId": "n119886", "question": "На чём стоит горшок с цветком?", "gold": "на полке", "prediction": "на полке", "exact": true, "first_word_match": false}
+{"id": "202042088", "imageId": "n449058", "question": "Какого цвета мотоцикл, на котором едет человек?", "gold": "серебристый", "prediction": "серебряный", "exact": false, "first_word_match": false}
+{"id": "20706242", "imageId": "n264887", "question": "Есть ли на этой фотографии шкафы или стулья?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201998421", "imageId": "n319845", "question": "Что находится под столом у окон?", "gold": "ковёр", "prediction": "стул", "exact": false, "first_word_match": false}
+{"id": "20644728", "imageId": "n250821", "question": "Какое животное сидит в спальне и выглядит грязным?", "gold": "кот", "prediction": "кот", "exact": true, "first_word_match": true}
+{"id": "201887077", "imageId": "n429961", "question": "Как и капуста слева от другой капусты, так и овощ справа от брокколи фиолетовые?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202102931", "imageId": "n386682", "question": "Что находится под микроволновкой?", "gold": "посудомоечная машина", "prediction": "духовка", "exact": false, "first_word_match": false}
+{"id": "201980742", "imageId": "n249903", "question": "Какая длина у плаката?", "gold": "короткая", "prediction": "1 метр", "exact": false, "first_word_match": false}
+{"id": "20600072", "imageId": "n196058", "question": "Дерево перед кустом?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "20427824", "imageId": "n281241", "question": "Есть ли на этом изображении либо лампа, либо стул?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201770960", "imageId": "n310625", "question": "Зубная паста находится слева?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202012583", "imageId": "n326988", "question": "Какие предметы мебели находятся за женщиной?", "gold": "шкафы", "prediction": "шкаф", "exact": false, "first_word_match": false}
+{"id": "202119647", "imageId": "n544255", "question": "Зонтик открыт и красный?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20299609", "imageId": "n195925", "question": "Что находится перед мостом?", "gold": "гора", "prediction": "горы", "exact": false, "first_word_match": false}
+{"id": "20492007", "imageId": "n335542", "question": "Кто смотрит на большую раму для картины?", "gold": "мужчина", "prediction": "человек", "exact": false, "first_word_match": false}
+{"id": "201593935", "imageId": "n200907", "question": "Рубашка с коротким рукавом и синего цвета из хлопка?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20667869", "imageId": "n181355", "question": "На чем сидит женщина?", "gold": "диване", "prediction": "софе", "exact": false, "first_word_match": false}
+{"id": "202162362", "imageId": "n69237", "question": "Что опирается на окно?", "gold": "карта", "prediction": "штора", "exact": false, "first_word_match": false}
+{"id": "20151976", "imageId": "n313060", "question": "Стол, который сделан из дерева, квадратный или круглый?", "gold": "квадратный", "prediction": "квадратный", "exact": true, "first_word_match": true}
+{"id": "20508338", "imageId": "n511913", "question": "Какого размера книги справа от бутылки вина?", "gold": "маленькие", "prediction": "маленькой", "exact": false, "first_word_match": false}
+{"id": "202059973", "imageId": "n14087", "question": "Какое животное белое?", "gold": "собака", "prediction": "собака", "exact": true, "first_word_match": true}
+{"id": "201235835", "imageId": "n527589", "question": "Что делает женщина?", "gold": "приседает", "prediction": "глядит на бананы", "exact": false, "first_word_match": false}
+{"id": "201756558", "imageId": "n567860", "question": "Какое животное молодое?", "gold": "котенок", "prediction": "котёнок", "exact": true, "first_word_match": true}
+{"id": "202023383", "imageId": "n95313", "question": "Из чего сделан поднос?", "gold": "из пластика", "prediction": "пластик", "exact": false, "first_word_match": false}
+{"id": "20724217", "imageId": "n369970", "question": "Кто носит штаны?", "gold": "сноубордист", "prediction": "сноубордист", "exact": true, "first_word_match": true}
+{"id": "201599870", "imageId": "n285391", "question": "Какого цвета эта подушка?", "gold": "коричневый", "prediction": "коричневая", "exact": false, "first_word_match": false}
+{"id": "20340778", "imageId": "n513100", "question": "Что находится под деревянным столом?", "gold": "стул", "prediction": "птица", "exact": false, "first_word_match": false}
+{"id": "20434790", "imageId": "n431447", "question": "Где стул?", "gold": "в ресторане", "prediction": "за столом", "exact": false, "first_word_match": false}
+{"id": "20631475", "imageId": "n570181", "question": "Кажутся ли черные брюки длинными?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202116920", "imageId": "n48494", "question": "Из чего сделан туннель над железной дорогой?", "gold": "из бетона", "prediction": "бетон", "exact": false, "first_word_match": false}
+{"id": "20756669", "imageId": "n433532", "question": "Полка выглядит коричневой?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202042000", "imageId": "n449058", "question": "Есть ли красный грузовик или автобус?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20724210", "imageId": "n369970", "question": "Кто катается на сноуборде?", "gold": "сноубордист", "prediction": "человек", "exact": false, "first_word_match": false}
+{"id": "202244293", "imageId": "n296467", "question": "Выглядит ли белая еда маленькой и густой?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201983618", "imageId": "n16378", "question": "За кем идет мужчина?", "gold": "за женщиной", "prediction": "на работу", "exact": false, "first_word_match": false}
+{"id": "201056265", "imageId": "n259002", "question": "Кого смотрит зритель?", "gold": "футболиста", "prediction": "соперника", "exact": false, "first_word_match": false}
+{"id": "20734044", "imageId": "n90944", "question": "Удобен ли гидрокостюм?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20204734", "imageId": "n532191", "question": "Какое устройство подключено к ноутбуку?", "gold": "зарядное устройство", "prediction": "клавиатура", "exact": false, "first_word_match": false}
+{"id": "202100620", "imageId": "n386688", "question": "Как называется водный транспорт, который находится выше парусных лодок слева?", "gold": "лодки", "prediction": "яхта", "exact": false, "first_word_match": false}
+{"id": "201511025", "imageId": "n575770", "question": "Какая одежда длинная?", "gold": "носки", "prediction": "спинка", "exact": false, "first_word_match": false}
+{"id": "201110662", "imageId": "n546616", "question": "Белый торт низкий или высокий?", "gold": "низкий", "prediction": "низкий", "exact": true, "first_word_match": true}
+{"id": "201467277", "imageId": "n437192", "question": "Какой величины медведь рядом с другим медведем?", "gold": "большой", "prediction": "меньше", "exact": false, "first_word_match": false}
+{"id": "201411217", "imageId": "n415215", "question": "С какой стороны находится туалетная щётка?", "gold": "справа", "prediction": "справа", "exact": true, "first_word_match": true}
+{"id": "202040328", "imageId": "n542609", "question": "Какова длина железнодорожных путей?", "gold": "длинные", "prediction": "20 метров", "exact": false, "first_word_match": false}
+{"id": "20550484", "imageId": "n579928", "question": "Короткая трава выглядит зелёной и сухой?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "20887216", "imageId": "n282436", "question": "Офис выглядит большим?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "201887109", "imageId": "n429961", "question": "Рядом с цветной капустой есть капуста?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202121899", "imageId": "n140421", "question": "Вы видите большие холодильники на картинке?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202227886", "imageId": "n77818", "question": "Изготовлен ли динамик из того же материала, что и мельница для перца?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "20716888", "imageId": "n67005", "question": "Какой предмет держит женщина?", "gold": "телефон", "prediction": "тело", "exact": false, "first_word_match": false}
+{"id": "20899123", "imageId": "n243701", "question": "Есть ли девочки около светофора в верхней части картинки?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201976541", "imageId": "n279173", "question": "Животное на улице кажется черным?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201319481", "imageId": "n508733", "question": "Рубашка с длинными рукавами черная или светло-голубая?", "gold": "светло-голубая", "prediction": "светло-голубая", "exact": true, "first_word_match": true}
+{"id": "201570712", "imageId": "n382416", "question": "Какая одежда белая?", "gold": "пальто", "prediction": "пальто", "exact": true, "first_word_match": true}
+{"id": "201641120", "imageId": "n532213", "question": "Какое это место?", "gold": "улица", "prediction": "улица", "exact": true, "first_word_match": true}
+{"id": "20248008", "imageId": "n49310", "question": "Кто носит брюки?", "gold": "женщина", "prediction": "человек", "exact": false, "first_word_match": false}
+{"id": "201711286", "imageId": "n302387", "question": "Какой формы камин, рядом с которым стоит инструмент?", "gold": "прямоугольная", "prediction": "квадратный", "exact": false, "first_word_match": false}
+{"id": "20923072", "imageId": "n480253", "question": "Какой транспорт устойчив?", "gold": "пожарная машина", "prediction": "автомобиль", "exact": false, "first_word_match": false}
+{"id": "202244281", "imageId": "n296467", "question": "Есть ли паста рядом с едой справа?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "202162516", "imageId": "n69237", "question": "Есть ли красные подушки или одеяла?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20836693", "imageId": "n507959", "question": "Что лежит на столе слева от гитары?", "gold": "украшения", "prediction": "туфли", "exact": false, "first_word_match": false}
+{"id": "201393775", "imageId": "n305495", "question": "Какой предмет мебели находится слева от мальчика, за которым стоит лампа?", "gold": "стул", "prediction": "стул", "exact": true, "first_word_match": true}
+{"id": "201879246", "imageId": "n496803", "question": "Кто держит ракетку, которая выглядит белой?", "gold": "спортсмен", "prediction": "никто", "exact": false, "first_word_match": false}
+{"id": "20480568", "imageId": "n520071", "question": "Есть ли бутылки с водой справа от деревянной книжной полки?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202241185", "imageId": "n460385", "question": "Стул находится слева от лампы?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "20645657", "imageId": "n98544", "question": "Есть ли туалетная бумага на стене?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20936108", "imageId": "n44249", "question": "Мужчина справа от стула?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20285064", "imageId": "n192021", "question": "Какой предмет мебели стоит на ковре?", "gold": "диван", "prediction": "стул", "exact": false, "first_word_match": false}
+{"id": "20204712", "imageId": "n532191", "question": "Зарядное устройство белое?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201982518", "imageId": "n526228", "question": "Есть ли зеркала или плоскогубцы?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201347368", "imageId": "n65202", "question": "Что делает человек, который смотрит вверх, катается на коньках или едет?", "gold": "катается на коньках", "prediction": "катается на коньках", "exact": true, "first_word_match": false}
+{"id": "202060062", "imageId": "n14087", "question": "Удобный диван слева?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20818879", "imageId": "n279581", "question": "Является ли деревянная бита тонкой и коричневой?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20136474", "imageId": "n446242", "question": "Брюки и полотенца одного цвета?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201756543", "imageId": "n567860", "question": "Какое животное изображено на этой фотографии?", "gold": "котёнок", "prediction": "котёнок", "exact": true, "first_word_match": true}
+{"id": "201400046", "imageId": "n344136", "question": "Что перед стеной?", "gold": "диван", "prediction": "диван", "exact": true, "first_word_match": true}
+{"id": "20899769", "imageId": "n186491", "question": "Какое устройство стоит на квадратном столе?", "gold": "ноутбук", "prediction": "ноутбук", "exact": true, "first_word_match": true}
+{"id": "201826642", "imageId": "n59627", "question": "Есть ли маленькие полотенца или одеяла?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201206888", "imageId": "n222915", "question": "На чём стоит миска?", "gold": "на бумагах", "prediction": "на столе", "exact": false, "first_word_match": false}
+{"id": "2053834", "imageId": "n146555", "question": "Опирается ли человек, стоящий, на что-то?", "gold": "на здания", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201621285", "imageId": "n275148", "question": "Изготовлены ли письменный стол и коробка для хранения из одного и того же материала?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201080212", "imageId": "n23181", "question": "Какого цвета диван слева на фотографии?", "gold": "синий", "prediction": "зеленый", "exact": false, "first_word_match": false}
+{"id": "20226870", "imageId": "n68769", "question": "Что перед столовыми приборами?", "gold": "бокал для вина", "prediction": "салфетка", "exact": false, "first_word_match": false}
+{"id": "201143145", "imageId": "n276011", "question": "Какого цвета деревянный пол?", "gold": "темно-коричневый", "prediction": "коричневый", "exact": false, "first_word_match": false}
+{"id": "201832461", "imageId": "n432591", "question": "Тумбочка слева?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "2053509", "imageId": "n146555", "question": "Изготовлены ли бутылка и мотоцикл из одного и того же материала?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "202244109", "imageId": "n296467", "question": "Какая еда не окрашена в радужные цвета?", "gold": "морковь", "prediction": "морковь", "exact": true, "first_word_match": true}
+{"id": "201037276", "imageId": "n393305", "question": "Перед кем находится пожарный гидрант?", "gold": "девочка", "prediction": "жене", "exact": false, "first_word_match": false}
+{"id": "20340468", "imageId": "n513100", "question": "Забор маленький и деревянный?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20503835", "imageId": "n324644", "question": "У высоких окон белый цвет?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "20434710", "imageId": "n431447", "question": "Кажется ли прозрачный контейнер закрытым?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201346616", "imageId": "n131634", "question": "Как выглядит большой мотоцикл, коричневый или серебристый?", "gold": "коричневый", "prediction": "коричневый", "exact": true, "first_word_match": true}
+{"id": "201504947", "imageId": "n298104", "question": "Где, по-вашему, стоит счастливый человек?", "gold": "на пляже", "prediction": "пляже", "exact": false, "first_word_match": false}
+{"id": "201988073", "imageId": "n470131", "question": "Лента находится за печеньем?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20482524", "imageId": "n195249", "question": "Кто стоит на поле?", "gold": "женщина", "prediction": "женщина", "exact": true, "first_word_match": true}
+{"id": "201589910", "imageId": "n260762", "question": "Отличается ли цвет шорт от цвета обуви?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "20492167", "imageId": "n335542", "question": "Выглядит ли идущий медведь маленьким?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20508729", "imageId": "n511913", "question": "Что за устройство держит блондинка, стоящая перед столом, контроллер Wii или телефон?", "gold": "контроллер Wii", "prediction": "контроллер wii", "exact": true, "first_word_match": false}
+{"id": "20954237", "imageId": "n498712", "question": "Багаж большой или маленький?", "gold": "большой", "prediction": "маленький", "exact": false, "first_word_match": false}
+{"id": "20922822", "imageId": "n480253", "question": "Что находится перед зелёными деревьями?", "gold": "сарай", "prediction": "автомобили", "exact": false, "first_word_match": false}
+{"id": "20302888", "imageId": "n318684", "question": "Облака тонкие и белые?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "201902771", "imageId": "n435808", "question": "Есть ли мониторы справа от черного объекта, который находится на коврике для мыши?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201185391", "imageId": "n95904", "question": "Деревья, которые сделаны из дерева, кажутся низкими и зелеными?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "20416746", "imageId": "n234722", "question": "Этот стол гладкий и темно-коричневый?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20744392", "imageId": "n562105", "question": "Кто стоит?", "gold": "бейсболисты", "prediction": "хоблітцелл", "exact": false, "first_word_match": false}
+{"id": "20797665", "imageId": "n16656", "question": "Эта обувь за собакой?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "2046418", "imageId": "n71728", "question": "Кто сидит рядом с женщиной?", "gold": "мальчик", "prediction": "человек", "exact": false, "first_word_match": false}
+{"id": "201480372", "imageId": "n39114", "question": "Кто стоит на насыпи?", "gold": "мальчик", "prediction": "мальчик", "exact": true, "first_word_match": true}
+{"id": "20827485", "imageId": "n283587", "question": "Какой предмет мебели находится за журнальным столиком?", "gold": "диван", "prediction": "диван", "exact": true, "first_word_match": true}
+{"id": "201482203", "imageId": "n470920", "question": "Какие фрукты находятся слева от женщины, держащей зонт?", "gold": "ягоды", "prediction": "яблоки", "exact": false, "first_word_match": false}
+{"id": "201654659", "imageId": "n6309", "question": "Как называется животное, перед которым находится забор?", "gold": "лошадь", "prediction": "лошадь", "exact": true, "first_word_match": true}
+{"id": "201337224", "imageId": "n329479", "question": "Велосипед припаркован рядом со скамейкой?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20609412", "imageId": "n437064", "question": "Тарелка выглядит белой?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "20162199", "imageId": "n202379", "question": "Деревья зелёные?", "gold": "нет", "prediction": "да", "exact": false, "first_word_match": false}
+{"id": "20480106", "imageId": "n520071", "question": "Какой высоты лампа, которая находится справа от компьютера?", "gold": "невысокая", "prediction": "высокая", "exact": false, "first_word_match": false}
+{"id": "201663406", "imageId": "n35676", "question": "Что находится под микроволновкой?", "gold": "духовка", "prediction": "кухня", "exact": false, "first_word_match": false}
+{"id": "201428809", "imageId": "n64959", "question": "Какого цвета пластиковый прибор?", "gold": "оранжевый", "prediction": "белый", "exact": false, "first_word_match": false}
+{"id": "201110526", "imageId": "n546616", "question": "Какая еда находится слева от младенца?", "gold": "зефир", "prediction": "торт", "exact": false, "first_word_match": false}
+{"id": "201987599", "imageId": "n501951", "question": "Есть ли скейтборды на дороге?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20262487", "imageId": "n172618", "question": "Есть ли зелёные ботинки или лыжи?", "gold": "да", "prediction": "нет", "exact": false, "first_word_match": false}
+{"id": "201758057", "imageId": "n4777", "question": "На чём стоит бумажная тара?", "gold": "стол", "prediction": "на столе", "exact": false, "first_word_match": false}
+{"id": "201704692", "imageId": "n164272", "question": "Есть ли коза перед большим зданием?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "20120075", "imageId": "n117888", "question": "В какой части находится скамейка?", "gold": "слева", "prediction": "справа", "exact": false, "first_word_match": false}
+{"id": "2098281", "imageId": "n513429", "question": "Вы видите телевизоры или колонки, которые не стоят?", "gold": "нет", "prediction": "нет", "exact": true, "first_word_match": true}
+{"id": "201175498", "imageId": "n357784", "question": "Что находится перед этой женщиной, кот или собака?", "gold": "кот", "prediction": "кот", "exact": true, "first_word_match": true}
+{"id": "201735551", "imageId": "n240973", "question": "Какая мебель находится над пустой миской?", "gold": "полки", "prediction": "стеллаж", "exact": false, "first_word_match": false}
+{"id": "201763807", "imageId": "n246334", "question": "На какой стороне изображения находится дом?", "gold": "справа", "prediction": "справа", "exact": true, "first_word_match": true}
+{"id": "20178162", "imageId": "n55058", "question": "Что находится на тарелке?", "gold": "кружка", "prediction": "сэндвич", "exact": false, "first_word_match": false}
+{"id": "201322743", "imageId": "n311910", "question": "Какой это знак?", "gold": "дорожный знак", "prediction": "указатель", "exact": false, "first_word_match": false}
+{"id": "20929555", "imageId": "n9181", "question": "Что находится перед инвалидной коляской?", "gold": "жилет", "prediction": "мотоцикл", "exact": false, "first_word_match": false}
+{"id": "201153420", "imageId": "n160664", "question": "Забор находится слева от пожилого человека, который носит серьгу?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}
+{"id": "202262632", "imageId": "n538039", "question": "Какого цвета фрисби, красное или жёлтое?", "gold": "красное", "prediction": "фиолетовый", "exact": false, "first_word_match": false}
+{"id": "20866131", "imageId": "n579256", "question": "Она держит еду справа?", "gold": "да", "prediction": "да", "exact": true, "first_word_match": true}

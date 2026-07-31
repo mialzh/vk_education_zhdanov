@@ -1,0 +1,17 @@
+{
+  "gqa_exact_match": {
+    "baseline": 0.43666666666666665,
+    "finetuned": 0.4666666666666667,
+    "delta": 0.030000000000000027
+  },
+  "gqa_first_word_match": {
+    "baseline": 0.4166666666666667,
+    "finetuned": 0.4533333333333333,
+    "delta": 0.036666666666666625
+  },
+  "mmbench_local_choice_accuracy": {
+    "baseline": 0.7766666666666666,
+    "finetuned": 0.7666666666666667,
+    "delta": -0.009999999999999898
+  }
+}

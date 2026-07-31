@@ -1,0 +1,11 @@
+{
+  "gqa": {
+    "samples": 300,
+    "exact_match": 0.43666666666666665,
+    "first_word_match": 0.4166666666666667
+  },
+  "mmbench": {
+    "samples": 300,
+    "local_choice_accuracy": 0.7766666666666666
+  }
+}
